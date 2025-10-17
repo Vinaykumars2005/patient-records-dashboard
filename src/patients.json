@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Ravi Kumar",
+    "age": 45,
+    "contact": "9876543210",
+    "avatar": "https://i.pravatar.cc/150?img=1",
+    "details": "History of hypertension. Allergic to penicillin."
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "age": 32,
+    "contact": "9876543211",
+    "avatar": "https://i.pravatar.cc/150?img=2",
+    "details": "No significant medical history. Routine check-up."
+  },
+  {
+    "id": 3,
+    "name": "Amit Singh",
+    "age": 51,
+    "contact": "9876543212",
+    "avatar": "https://i.pravatar.cc/150?img=3",
+    "details": "Diagnosed with Type 2 Diabetes. Follow-up required."
+  },
+  {
+    "id": 4,
+    "name": "Sunita Devi",
+    "age": 28,
+    "contact": "9876543213",
+    "avatar": "https://i.pravatar.cc/150?img=4",
+    "details": "Fractured arm from a fall. Cast applied."
+  },
+  {
+    "id": 5,
+    "name": "Vikram Rathod",
+    "age": 60,
+    "contact": "9876543214",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "details": "Complaining of joint pain. Referred to orthopedics."
+  }
+]
